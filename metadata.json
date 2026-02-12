@@ -1,0 +1,8 @@
+{
+  "name": "TeleDoc Brasil - Consultas e Atestados Online",
+  "description": "Plataforma profissional de telemedicina focada na emissão de atestados médicos válidos em todo o território nacional através de triagem inteligente.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
