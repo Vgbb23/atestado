@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/api/pix/charge", "destination": "/api/pix/charge" },
+    { "source": "/api/order/:id", "destination": "/api/order/:id" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
